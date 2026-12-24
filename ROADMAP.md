@@ -96,6 +96,7 @@ For how the project is built today see `README.md` (site) and
   "Looking inside").
 
 ## Log
+- 2026-12-24: note widget 2.1: only the Feedback button stays on the page, the links to the personal site are inside its panel
 - 2026-11-21: 🤖 ROADMAP translated to English (language rule: projects in English or bilingual EN/IT). 🤖 the menu scraper also reads menus published as images (OCR with `tesseract`, `menuSource: "ocr"`, optional), with tests and `tesseract-ocr` in the workflow.
 - 2026-11-14: 🤖 the menu scraper also reads menus published as PDFs (`pdftotext`, `menuSource: "pdf"`), with tests and a `poppler-utils` step in the workflow; image OCR still to do.
 - 2026-11-07: 🤖 venue photo from Wikimedia Commons in the card (`enrich:photos`, `photoRef` in `fetch:osm`, author/licence attribution, parsing tests); coverage 23/4713.
